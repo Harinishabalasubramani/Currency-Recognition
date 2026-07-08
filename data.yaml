@@ -1,0 +1,6 @@
+train: C:/Users/user/Desktop/2026 - 2027 Projects/Development/Currency Detection/train/images
+val: C:/Users/user/Desktop/2026 - 2027 Projects/Development/Currency Detection/valid/images
+test: C:/Users/user/Desktop/2026 - 2027 Projects/Development/Currency Detection/test/images
+
+nc: 7
+names: ['1- 10 Rupees', '2- 20 Rupees', '3- 50 Rupees', '4- 100 Rupees', '5- 200 Rupees', '6- 500 Rupees', '7- 2000 Rupees']
